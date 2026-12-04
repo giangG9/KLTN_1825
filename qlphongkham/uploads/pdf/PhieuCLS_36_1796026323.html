@@ -1,0 +1,235 @@
+
+        <!DOCTYPE html>
+        <html lang="vi">
+        <head>
+            <meta charset="UTF-8">
+            <title>Phiếu Kết Quả Xét Nghiệm / Cận Lâm Sàng</title>
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+            <style>
+                body { font-family: "Times New Roman", Times, serif; font-size: 13.5px; color: #000; background: #f2f4f7; }
+                .sheet { width: 210mm; min-height: 297mm; padding: 14mm 15mm; margin: auto; background: #fff; box-shadow: 0 0 12px rgba(0,0,0,0.12); }
+                .header-hospital { text-transform: uppercase; font-weight: bold; font-size: 13px; }
+                .title-report { text-transform: uppercase; font-weight: bold; font-size: 18px; color: #005b6b; letter-spacing: 0.4px; }
+                .table-info td { padding: 3px 6px; border: none; vertical-align: top; }
+                .table-result th { background-color: #eef3f5 !important; text-align: center; vertical-align: middle; border: 1px solid #000 !important; font-size: 13px; }
+                .table-result td { vertical-align: middle; border: 1px solid #000 !important; padding: 5px 8px; font-size: 13px; }
+                @media print {
+                    body { background: none; }
+                    .sheet { box-shadow: none; padding: 0; width: 100%; }
+                    .no-print { display: none !important; }
+                }
+            </style>
+        </head>
+        <body class="py-3">
+            <div class="sheet">
+                <div class="row border-bottom pb-2 mb-3">
+                    <div class="col-7">
+                        <div class="header-hospital">SỞ Y TẾ TP. HỒ CHÍ MINH</div>
+                        <div class="header-hospital" style="color: #007687;">PHÒNG KHÁM ĐA KHOA HƯNG PHÁT</div>
+                        <small>ĐC: Số 123, Đường Lê Văn Việt, TP. Thủ Đức, TP.HCM</small><br>
+                        <small>ĐT: 1900 1234 - Email: hungphatclinic@gmail.com</small>
+                    </div>
+                    <div class="col-5 text-end">
+                        <div class="title-report" style="font-size: 16px;">KẾT QUẢ XÉT NGHIỆM</div>
+                        <div class="fw-bold">Mã số: XN261130-0036</div>
+                        <small class="text-muted">Mã HS: 44 | PID: BN0008</small>
+                    </div>
+                </div>
+
+                <table class="table table-info mb-3">
+                    <tr>
+                        <td style="width: 16%;"><b>Họ và tên:</b></td>
+                        <td style="width: 44%;" class="text-uppercase fw-bold">Vũ Thị Nhi</td>
+                        <td style="width: 16%;"><b>Ngày sinh:</b></td>
+                        <td style="width: 24%;">2026-10-28</td>
+                    </tr>
+                    <tr>
+                        <td><b>Giới tính:</b></td>
+                        <td>nam</td>
+                        <td><b>Dịch vụ:</b></td>
+                        <td>Lấy máu xét nghiệm</td>
+                    </tr>
+                    <tr>
+                        <td><b>Địa chỉ:</b></td>
+                        <td colspan="3">4/7/1 đường số 3 khu phố 5 Phường Hiệp Bình Phước TP.HCM</td>
+                    </tr>
+                    <tr>
+                        <td><b>Bệnh phẩm:</b></td>
+                        <td>Máu (Blood)</td>
+                        <td><b>Chất lượng mẫu:</b></td>
+                        <td>Đạt (Passed)</td>
+                    </tr>
+                    <tr>
+                        <td><b>Chẩn đoán:</b></td>
+                        <td colspan="3">Chờ kết quả cận lâm sàng</td>
+                    </tr>
+                    <tr>
+                        <td colspan="4" class="text-muted" style="font-size: 12px;">
+                            Lấy mẫu: <b>15:11:38 30/11/2026</b> (NV lấy mẫu: <b>hai an</b>) &nbsp;|&nbsp;
+                            Nhận mẫu: <b>15:11:38 30/11/2026</b> (NV nhận mẫu: <b>hai an</b>)
+                        </td>
+                    </tr>
+                </table>
+
+                <table class="table table-bordered table-result mb-3">
+                    <thead>
+                        <tr>
+                            <th style="width: 32%;">Xét nghiệm (Test)</th>
+                            <th style="width: 18%;">Kết quả (Results)</th>
+                            <th style="width: 15%;">Đơn vị (Units)</th>
+                            <th style="width: 35%;">Khoảng tham chiếu (Ref. ranges)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        
+                    <tr class="table-secondary">
+                        <td colspan="4" class="fw-bold text-uppercase" style="font-size: 12.5px;">XN SINH HÓA (BIOCHEMISTRY)</td>
+                    </tr>
+                <tr>
+                    <td>Glucose</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mmol/L</td>
+                    <td>3.9 - 5.6 mmol/L</td>
+                </tr>
+                <tr>
+                    <td>Glucose</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mg/dL</td>
+                    <td>70 - 101 mg/dL</td>
+                </tr>
+                <tr>
+                    <td>Ure</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mmol/L</td>
+                    <td>1.7 - 8.3 mmol/L</td>
+                </tr>
+                <tr>
+                    <td>Ure</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mg/dL</td>
+                    <td>10.2 - 49.7 mg/dL</td>
+                </tr>
+                <tr>
+                    <td>Creatinine</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">umol/L</td>
+                    <td>Nam: 74 - 114; Nữ: 58 - 96 umol/L</td>
+                </tr>
+                <tr>
+                    <td>Creatinine</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mg/dL</td>
+                    <td>Nam: 0.83 - 1.28; Nữ: 0.66 - 1.09 mg/dL</td>
+                </tr>
+                <tr>
+                    <td>eGFR (CKD-EPI 2021)</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mL/phút</td>
+                    <td>&gt;= 60 ml/ph/1.73 m2</td>
+                </tr>
+                <tr>
+                    <td>Cholesterol</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mmol/L</td>
+                    <td>3.9 - 5.2 mmol/L</td>
+                </tr>
+                <tr>
+                    <td>Cholesterol</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mg/dL</td>
+                    <td>150 - 200 mg/dL</td>
+                </tr>
+                <tr>
+                    <td>HDL Cholesterol</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mmol/L</td>
+                    <td>&gt; 0.9 mmol/L</td>
+                </tr>
+                <tr>
+                    <td>HDL Cholesterol</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mg/dL</td>
+                    <td>&gt; 35 mg/dL</td>
+                </tr>
+                <tr>
+                    <td>Non - HDL Cholesterol</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mmol/L</td>
+                    <td>mmol/L</td>
+                </tr>
+                <tr>
+                    <td>Non - HDL Cholesterol</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mg/dL</td>
+                    <td>mg/dL</td>
+                </tr>
+                <tr>
+                    <td>LDL Cholesterol</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mmol/L</td>
+                    <td>&lt; 3.4 mmol/L</td>
+                </tr>
+                <tr>
+                    <td>LDL Cholesterol</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mg/dL</td>
+                    <td>&lt; 131 mg/dL</td>
+                </tr>
+                <tr>
+                    <td>Natri</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mmol/L</td>
+                    <td>136 - 146 mmol/L</td>
+                </tr>
+                <tr>
+                    <td>Kali</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mmol/L</td>
+                    <td>3.4 - 5.1 mmol/L</td>
+                </tr>
+                <tr>
+                    <td>Định lượng Clo</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mmol/L</td>
+                    <td>98 - 109 mmol/L</td>
+                </tr>
+                <tr>
+                    <td>Calci ion hoá</td>
+                    <td class="text-center fw-bold"></td>
+                    <td class="text-center">mmol/L</td>
+                    <td>1.17 - 1.29 mmol/L</td>
+                </tr>
+                    </tbody>
+                </table>
+
+                <div class="border p-2 mb-3 bg-light" style="font-size: 12.5px;">
+                    <b>Sinh hiệu & Bảng kiểm:</b> Mạch: 99 l/p | HA: 120/80 mmHg | SpO2: 98% | Cao/Nặng: 100cm / 80kg | Dị ứng: Có | Chống đông: Không | Tình trạng sau: <b>An toàn</b><br>
+                    <b>Nhận định / Kết luận chuyên môn:</b> gyhuij
+                </div>
+
+                <div class="small text-muted mb-3" style="font-size: 11.5px;">
+                    <b>Ghi chú:</b> Ký hiệu <b>(*)</b> nghĩa là kết quả nằm ngoài khoảng tham chiếu tham khảo.
+                </div>
+
+                <div class="row mt-4">
+                    <div class="col-6 text-center">
+                        <p class="fw-bold mb-1">Bác sĩ chỉ định</p>
+                        <small class="text-muted">(Ký, ghi rõ họ tên)</small><br><br>
+                        <b>văn vinh</b>
+                    </div>
+                    <div class="col-6 text-center">
+                        <p class="text-muted mb-1"><i>Ngày 30 tháng 11 năm 2026</i></p>
+                        <p class="fw-bold mb-1">Bác sĩ duyệt / Trả kết quả</p>
+                        <small class="text-muted">(Ký và ghi rõ họ tên)</small>
+                        <br><br><br>
+                        <b class="text-uppercase">hai an</b>
+                    </div>
+                </div>
+
+                <div class="text-center mt-4 no-print">
+                    <button onclick="window.print();" class="btn text-white px-4 fw-bold rounded-pill" style="background-color: #007687;"><i class="fas fa-print me-1"></i> In Phiếu Kết Quả</button>
+                    <button onclick="window.close();" class="btn btn-outline-secondary px-4 fw-bold rounded-pill ms-2">Đóng</button>
+                </div>
+            </div>
+        </body>
+        </html>
